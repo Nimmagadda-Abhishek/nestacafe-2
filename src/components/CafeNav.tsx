@@ -5,6 +5,7 @@ const navItems = [
   { label: "About", href: "#about" },
   { label: "Menu", href: "#menu" },
   { label: "Gallery", href: "#gallery" },
+  { label: "Instagram", href: "#instagram-feed" },
   { label: "Visit", href: "#contact" },
 ];
 

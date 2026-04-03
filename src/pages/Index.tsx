@@ -3,6 +3,7 @@ import CafeHero from "@/components/CafeHero";
 import CafeAbout from "@/components/CafeAbout";
 import CafeMenu from "@/components/CafeMenu";
 import CafeGallery from "@/components/CafeGallery";
+import InstagramFeed from "@/components/InstagramFeed";
 import CafeTestimonials from "@/components/CafeTestimonials";
 import CafeContact from "@/components/CafeContact";
 import CafeFooter from "@/components/CafeFooter";
@@ -15,6 +16,7 @@ const Index = () => {
       <CafeAbout />
       <CafeMenu />
       <CafeGallery />
+      <InstagramFeed />
       <CafeTestimonials />
       <CafeContact />
       <CafeFooter />
